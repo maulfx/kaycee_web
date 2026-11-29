@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaycee Studio — Free Creator Extensions & Apps</title>
+  <meta
+    name="description"
+    content="Official download hub for Kaycee Kit, Kaycee Flow, Kaycee Checker, and Kaycee Uploud — free local After Effects extensions, Telegram analyzer bot, and 60FPS Chrome uploader."
+  />
+  <link rel="icon" type="image/png" href="assets/columbina/columbina-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Minimalist Web-View Navbar (No Login, No Dev Button) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-link" data-nav-home>
+        <span class="brand-sq primary">K</span>
+        <span class="brand-sq accent">↓</span>
+        <span class="brand-name">Kaycee Studio</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#downloads" class="nav-link" data-section="downloads">Downloads</a></li>
+        <li><a href="#install-guide" class="nav-link" data-section="install-guide">Install Guide</a></li>
+        <li><a href="#changelog" class="nav-link" data-section="changelog">Changelog</a></li>
+        <li><a href="#support" class="nav-link" data-section="support">Support</a></li>
+      </ul>
+
+      <div class="nav-status-pill" aria-label="4 Free Releases">
+        <span>✦</span>
+        <span>4 Free Releases</span>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Open menu"
+      >
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       HOME VIEW (Main Download Hub)
+       ===================================================================== -->
+  <main id="homeView">
+    <!-- Top Fold: Ghost Columbina Watermark + Featured Carousel + 4-Col Bento -->
+    <section class="top-fold-wrapper" id="home">
+      <img
+        src="assets/columbina/columbina-watermark.png"
+        alt=""
+        class="columbina-watermark"
+        aria-hidden="true"
+      />
+
+      <div class="container">
+        <!-- Featured Release Carousel Banner -->
+        <div class="hero-stage">
+          <button
+            type="button"
+            class="hero-chevron prev"
+            id="heroPrev"
+            aria-label="Previous featured app"
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            class="hero-chevron next"
+            id="heroNext"
+            aria-label="Next featured app"
+          >
+            ›
+          </button>
+
+          <div class="hero-banner-shell">
+            <div class="hero-banner">
+              <div class="hero-blush-blob" aria-hidden="true"></div>
+              <div class="hero-char-glow" aria-hidden="true"></div>
+
+              <div class="hero-content" id="heroContent">
+                <p class="hero-eyebrow" id="heroEyebrow">
+                  KAYCEE STUDIO  ◇  FEATURED RELEASE · v4.0
+                </p>
+                <h1 class="hero-title" id="heroTitle">Kaycee Kit</h1>
+                <p class="hero-desc" id="heroDesc">
+                  All-in-One After Effects Extension with Local RTX GPU AI — fast batch
+                  Pre-Comp, Audio AI stem split, Bg Remover &amp; Auto Caption.
+                </p>
+
+                <div class="hero-actions">
+                  <button
+                    type="button"
+                    class="btn btn-white-hero"
+                    id="heroDownloadBtn"
+                  >
+                    ↓ Download v4.0 (.zip)
+                  </button>
+                  <button
+                    type="button"
+                    class="btn-hero-link"
+                    id="heroDetailsBtn"
+                  >
+                    View Details
+                  </button>
+                </div>
+              </div>
+
+              <div class="hero-dashes" id="heroDashes" role="tablist" aria-label="Featured releases"></div>
+            </div>
+
+            <!-- Columbina Pop-Out Cutout rising gracefully above banner top edge -->
+            <div class="columbina-popout-wrap" aria-hidden="true">
+              <img
+                src="assets/columbina/columbina-hero.png"
+                alt="Columbina"
+                class="columbina-popout-img"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Quick Download Bento Row -->
+        <div class="bento-grid">
+          <!-- Col 1: App Previews > + 2 Real UI Thumbnails + All Downloads -->
+          <div class="bento-col-previews">
+            <h2 class="bento-heading">App Previews <span>›</span></h2>
+            <div class="bento-preview-pair">
+              <button
+                type="button"
+                class="bento-preview-card"
+                data-lightbox="kaycee-kit"
+                aria-label="Preview Kaycee Kit main interface"
+              >
+                <img src="assets/previews/ui-kaycee-kit.png" alt="Kaycee Kit UI" />
+                <div class="bento-preview-scrim">
+                  <span class="bento-preview-title">Kaycee Kit</span>
+                  <span class="bento-preview-sub">v4.0 · .zip</span>
+                </div>
+              </button>
+
+              <button
+                type="button"
+                class="bento-preview-card"
+                data-lightbox="kaycee-flow"
+                aria-label="Preview Kaycee Flow main interface"
+              >
+                <img src="assets/previews/ui-kaycee-flow.png" alt="Kaycee Flow UI" />
+                <div class="bento-preview-scrim">
+                  <span class="bento-preview-title">Kaycee Flow</span>
+                  <span class="bento-preview-sub">v1.5+ · .zip</span>
+                </div>
+              </button>
+            </div>
+            <a href="#downloads" class="btn btn-outline-ink btn-bento-all">
+              All Downloads
+            </a>
+          </div>
+
+          <!-- Col 2: Quick Download 4 Color-Stepped Stacked Pills -->
+          <div class="bento-col-quick">
+            <h2 class="bento-heading centered">Quick Download</h2>
+            <div class="quick-dl-stack" id="quickDownloadStack"></div>
+          </div>
+
+          <!-- Col 3: 2 Stacked Rounded Columbina Tiles -->
+          <div class="bento-col-tiles">
+            <div class="columbina-tile-stack">
+              <div class="columbina-tile top">
+                <img
+                  src="assets/columbina/columbina-avatar.png"
+                  alt="Columbina Portrait"
+                />
+              </div>
+              <div class="columbina-tile bottom">
+                <img
+                  src="assets/columbina/columbina-closeup.png"
+                  alt="Columbina Closeup"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Col 4: 3 Pastel Store Highlight Cards -->
+          <div class="bento-col-highlights">
+            <div class="highlight-stack">
+              <div class="highlight-card blush">
+                <span class="highlight-emblem" aria-hidden="true">✦</span>
+                <div>
+                  <h3>100% Free &amp; Offline</h3>
+                  <p>No login, no subscription, and no cloud locks — install locally and create.</p>
+                </div>
+              </div>
+              <div class="highlight-card orchid">
+                <span class="highlight-emblem" aria-hidden="true">⚡</span>
+                <div>
+                  <h3>RTX CUDA Powered</h3>
+                  <p>Hardware NVIDIA GPU acceleration for BS-RoFormer, BiRefNet &amp; Whisper AI.</p>
+                </div>
+              </div>
+              <div class="highlight-card wisteria">
+                <span class="highlight-emblem" aria-hidden="true">✓</span>
+                <div>
+                  <h3>Direct GitHub ZIP</h3>
+                  <p>Official GitHub .zip packages, Chrome MV3 builds &amp; instant Telegram bot access.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: 2x2 DOWNLOAD CATALOG (REAL MAIN APP UIs)
+         =================================================================== -->
+    <section class="section section-soft" id="downloads">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow-pill">OFFICIAL DOWNLOADS  ·  REAL APP INTERFACES</span>
+          <h2 class="section-title">Download Extensions &amp; Apps</h2>
+          <div class="section-bar"></div>
+          <p class="section-subtitle">
+            Preview the actual main interface of each app before downloading — lightweight,
+            local-first, and 100% free.
+          </p>
+        </div>
+
+        <div class="filter-row" id="catalogFilters" role="tablist" aria-label="Filter by platform">
+          <button type="button" class="filter-pill active" data-filter="all">All Releases (4)</button>
+          <button type="button" class="filter-pill" data-filter="ae">After Effects (.zip)</button>
+          <button type="button" class="filter-pill" data-filter="telegram">Telegram Bot</button>
+          <button type="button" class="filter-pill" data-filter="chrome">Chrome (.zip)</button>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 3: INTERACTIVE INSTALL GUIDE & FAQ
+         =================================================================== -->
+    <section class="section section-white" id="install-guide">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow-pill">STEP-BY-STEP SETUP  ·  ZERO HASSLE</span>
+          <h2 class="section-title">Installation Guide &amp; FAQ</h2>
+          <div class="section-bar"></div>
+          <p class="section-subtitle">
+            Everything you need to install Kaycee Kit, Kaycee Flow, Kaycee Uploud, and get
+            started with Kaycee Checker.
+          </p>
+        </div>
+
+        <div class="filter-row" id="guideTabs" role="tablist" aria-label="Select install guide">
+          <button type="button" class="filter-pill active" data-guide="ae">After Effects (.zip)</button>
+          <button type="button" class="filter-pill" data-guide="chrome">Chrome Extension (.zip)</button>
+          <button type="button" class="filter-pill" data-guide="telegram">Telegram Bot (Cloud)</button>
+        </div>
+
+        <div class="guide-split" id="guideContent"></div>
+
+        <h3 class="faq-heading">Frequently Asked Questions</h3>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 4: CHANGELOG & VERSION ARCHIVE
+         =================================================================== -->
+    <section class="section section-soft" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow-pill">ALL RELEASES  ·  FULL HISTORY</span>
+          <h2 class="section-title">Changelog &amp; Version Archive</h2>
+          <div class="section-bar"></div>
+          <p class="section-subtitle">
+            Track every new feature, GPU optimization, and bug fix — or jump straight to each
+            release package.
+          </p>
+        </div>
+
+        <div class="filter-row" id="changelogFilters">
+          <button type="button" class="filter-pill active" data-cl="all">All Apps</button>
+          <button type="button" class="filter-pill" data-cl="kaycee-kit">Kaycee Kit</button>
+          <button type="button" class="filter-pill" data-cl="kaycee-flow">Kaycee Flow</button>
+          <button type="button" class="filter-pill" data-cl="kaycee-checker">Kaycee Checker</button>
+          <button type="button" class="filter-pill" data-cl="kaycee-uploud">Kaycee Uploud</button>
+        </div>
+
+        <div class="changelog-stack" id="changelogStack"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: SUPPORT LINKS & WISTERIA FOOTER
+         =================================================================== -->
+    <footer class="support-section" id="support">
+      <div class="container">
+        <div class="support-grid">
+          <a
+            href="https://github.com/maulfx"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="support-card"
+          >
+            <span class="support-icon" style="background: #4a3a5e">GH</span>
+            <div>
+              <strong>GitHub Releases</strong>
+              <span>github.com/maulfx</span>
+            </div>
+          </a>
+
+          <a
+            href="https://www.tiktok.com/@kaycee.onw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="support-card"
+          >
+            <span class="support-icon" style="background: #2b2138">TT</span>
+            <div>
+              <strong>TikTok Updates</strong>
+              <span>@kaycee.onw</span>
+            </div>
+          </a>
+
+          <a
+            href="https://www.instagram.com/kaycee.onw/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="support-card"
+          >
+            <span class="support-icon" style="background: #c76d93">IG</span>
+            <div>
+              <strong>Instagram</strong>
+              <span>@kaycee.onw</span>
+            </div>
+          </a>
+
+          <a href="mailto:kaycee.onw@gmail.com" class="support-card">
+            <span class="support-icon" style="background: #9e8bc4">@</span>
+            <div>
+              <strong>Bug Report / Email</strong>
+              <span>kaycee.onw@gmail.com</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="footer-banner">
+          <div>
+            <h4>Kaycee Studio  ·  Free Creator Extensions &amp; Apps</h4>
+            <p>© 2026 Achmad Maulana (Kaycee). All Releases Free  ·  Kit · Flow · Checker · Uploud</p>
+          </div>
+          <div class="footer-edition-pill">✦  Columbina Edition</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =====================================================================
+       DEDICATED APP DETAIL VIEW (All 4 Apps — #app/kaycee-kit etc.)
+       ===================================================================== -->
+  <section class="detail-view hidden" id="detailView" aria-live="polite">
+    <img
+      src="assets/columbina/columbina-watermark.png"
+      alt=""
+      class="columbina-watermark"
+      aria-hidden="true"
+    />
+    <div class="container" style="position: relative; z-index: 2" id="detailContainer"></div>
+  </section>
+
+  <!-- =====================================================================
+       DOWNLOAD CONFIRMATION MODAL
+       ===================================================================== -->
+  <div class="modal-backdrop hidden" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="dlModalTitle">
+    <div class="modal-card">
+      <div class="modal-hero">
+        <button type="button" class="modal-close" data-close-modal="downloadModal" aria-label="Close">×</button>
+        <div class="modal-status-pill" id="dlModalStatus">✓  DOWNLOAD READY</div>
+        <h3 id="dlModalTitle">Kaycee Kit v4.0</h3>
+        <p id="dlModalMeta">Kaycee_Kit_v4.0.zip  ·  18.4 MB  ·  GitHub Archive</p>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-lead" id="dlModalLead">Ready to grab the official ZIP archive from GitHub.</p>
+        <p class="modal-sub" id="dlModalSub">
+          Click the button below to download the direct GitHub ZIP archive.
+        </p>
+
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-lavender btn-lg"
+          id="dlModalPrimary"
+          style="width: 100%"
+        >
+          ↓ Direct Download (.zip)
+        </a>
+
+        <div class="modal-next-box">
+          <h4>NEXT STEPS TO INSTALL</h4>
+          <ul id="dlModalSteps"></ul>
+        </div>
+
+        <div class="modal-footer-btns">
+          <button type="button" class="btn btn-outline-ink" id="dlModalGuideBtn">
+            Read Full Install Guide
+          </button>
+          <a
+            href="https://github.com/maulfx/kaycee_script"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-soft"
+            id="dlModalSecondaryBtn"
+          >
+            View Repo on GitHub ↗
+          </a>
+        </div>
+
+        <p class="modal-trust">
+          Official Release · 100% Free &amp; Local · No Account Required
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       FULL-SIZE UI SCREENSHOT LIGHTBOX
+       ===================================================================== -->
+  <div class="modal-backdrop hidden" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="modal-card lightbox-card">
+      <div class="lightbox-header">
+        <div>
+          <h3 id="lbTitle">Kaycee Kit — Main Interface Preview</h3>
+          <p id="lbSub">1400 × 960 Retina Capture · Actual AE Panel</p>
+        </div>
+        <button type="button" class="modal-close dark" data-close-modal="lightboxModal" aria-label="Close">×</button>
+      </div>
+
+      <div class="lightbox-stage" id="lbStage"></div>
+
+      <div class="lightbox-switch-label">SWITCH APP INTERFACE</div>
+      <div class="lightbox-switcher" id="lbSwitcher"></div>
+
+      <div class="lightbox-actions">
+        <button type="button" class="btn btn-lavender" id="lbDownloadBtn" style="height: 44px">
+          ↓ Download Kaycee Kit v4.0 (.zip)
+        </button>
+        <button type="button" class="btn btn-outline-ink" id="lbDetailBtn" style="height: 44px">
+          Open Full Details →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer hidden" id="mobileDrawer" role="dialog" aria-modal="true">
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="brand-name" style="margin: 0">Kaycee Studio</span>
+        <button type="button" class="modal-close dark" id="closeDrawerBtn" aria-label="Close menu">×</button>
+      </div>
+      <a href="#home" class="mobile-drawer-link" data-drawer-link>Home</a>
+      <a href="#downloads" class="mobile-drawer-link" data-drawer-link>Downloads</a>
+      <a href="#install-guide" class="mobile-drawer-link" data-drawer-link>Install Guide</a>
+      <a href="#changelog" class="mobile-drawer-link" data-drawer-link>Changelog</a>
+      <a href="#support" class="mobile-drawer-link" data-drawer-link>Support</a>
+    </div>
+  </div>
+
+  <!-- Copy / Action Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/apps-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
