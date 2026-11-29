@@ -1,0 +1,15 @@
+.git
+.git/**
+.cloudflare
+.cloudflare/**
+.gitignore
+.assetsignore
+dist
+dist/**
+build-dist.mjs
+node_modules
+node_modules/**
+README.md
+package.json
+package-lock.json
+cloudflare.config.ts

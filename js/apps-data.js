@@ -1,58 +1,60 @@
 /**
  * Kaycee Studio — Central App & Release Data Registry
- * Edit versions, download links, release notes, or guides right here.
+ * Versions, release tags, download ZIPs, and changelogs synced directly from github.com/maulfx.
  */
 window.KAYCEE_HUB_DATA = {
   apps: [
     {
       id: "kaycee-kit",
+      githubRepo: "maulfx/kaycee_script",
       name: "Kaycee Kit",
       mobileTitle: "Kaycee\nKit",
-      eyebrow: "KAYCEE STUDIO  ◇  FEATURED RELEASE · v4.0",
+      eyebrow: "KAYCEE STUDIO  ◇  FEATURED RELEASE · v1.2",
       subtitle: "All-in-One After Effects Workflow & Local GPU AI Extension",
       heroDesc:
         "All-in-One After Effects Extension with Local RTX GPU AI — fast batch Pre-Comp, Audio AI stem split, Bg Remover & Auto Caption.",
       shortDesc:
         "1-click Pre-Comp/Decomp/Invert, Comp Size & FPS presets, plus local RTX CUDA Audio AI, Bg Remover & Auto Caption.",
       detailDesc:
-        "Download the official ZIP package from GitHub to unlock 1-click Pre-Comp, Decomp, Comp Presets, Anchor Point D-Pad, plus local CUDA Audio AI, Background Remover, and Whisper Auto Caption right inside After Effects.",
-      version: "v4.0",
-      versionBadge: "v4.0 STABLE",
+        "Download the official ZIP release from GitHub to unlock 1-click Pre-Comp, Decomp, Comp Presets, Anchor Point D-Pad, plus local CUDA Audio AI, Background Remover, and Whisper Auto Caption right inside After Effects.",
+      version: "v1.2",
+      versionBadge: "v1.2 RELEASE",
       size: "GitHub .ZIP",
-      verSize: "v4.0 · GitHub .ZIP",
-      fileName: "Kaycee_Kit_v4.0.zip",
+      verSize: "v1.2 · GitHub .ZIP",
+      fileName: "Kaycee_Kit_v1.2.zip",
       category: "ae",
       platformLabel: "After Effects Ext",
       packageBadge: "AFTER EFFECTS .ZIP",
       compat: "Windows 10/11 · AE CC 2020 – 2025",
       pillColor: "lavender",
-      quickLabel: "Kaycee Kit · v4.0 (.zip)",
+      quickLabel: "Kaycee Kit · v1.2 (.zip)",
       quickIcon: "download",
       primaryCta: "↓ Download .zip",
-      heroCta: "↓ Download v4.0 (.zip)",
-      detailCta: "↓ Download Kaycee Kit v4.0 (.zip)",
+      heroCta: "↓ Download v1.2 (.zip)",
+      detailCta: "↓ Download Kaycee Kit v1.2 (.zip)",
       secondaryCta: "GitHub ↗",
       actionType: "download",
-      downloadUrl: "https://github.com/maulfx/kaycee_script/archive/refs/heads/main.zip",
+      downloadUrl: "https://github.com/maulfx/kaycee_script/archive/refs/tags/1.2.zip",
       repoUrl: "https://github.com/maulfx/kaycee_script",
+      releasesUrl: "https://github.com/maulfx/kaycee_script/releases",
       buildNote:
-        "Direct GitHub ZIP · Includes PlayerDebugMode helper & Settings AI Engine Manager",
+        "GitHub Release Tag 1.2 (29 Nov 2026) · Direct ZIP · Includes Settings AI Engine Manager",
       previewImage: "assets/previews/ui-kaycee-kit.png",
       previewBg: "#CFE1F2",
       previewCaption: "1400 × 960 Retina Capture · Actual AE Panel",
       stageStyle: "fit",
       chips: ["Audio AI (RoFormer)", "Bg Remover (BiRefNet)", "Auto Caption"],
       specs: [
-        { label: "PACKAGE TYPE", value: "GitHub .ZIP" },
+        { label: "GITHUB RELEASE", value: "v1.2 (Tag 1.2)" },
         { label: "SUPPORTED AE", value: "CC 2020 – 2025" },
         { label: "ACCELERATION", value: "RTX CUDA / CPU" },
       ],
       mobileSpecs: [
-        { label: "FORMAT", value: "GitHub .ZIP" },
+        { label: "RELEASE", value: "v1.2 .ZIP" },
         { label: "HOST", value: "AE 2020+" },
         { label: "GPU", value: "RTX CUDA" },
       ],
-      sectionLeftTitle: "What's Included in v4.0",
+      sectionLeftTitle: "What's Included in v1.2",
       features: [
         {
           num: "01",
@@ -78,10 +80,10 @@ window.KAYCEE_HUB_DATA = {
       sectionRightTitle: "Installation & Requirements",
       setupPill: "5-STEP SETUP",
       setupSteps: [
-        "1. Download Kaycee_Kit_v4.0.zip from GitHub",
+        "1. Download Kaycee_Kit_v1.2.zip from GitHub Releases",
         "2. Extract folder to Adobe\\CEP\\extensions\\",
         "3. Run 1-click PlayerDebugMode .REG helper",
-        "4. Open Window → Extensions → Kaycee Kit",
+        "4. Open Window → Extensions → Kaycee",
         "5. Open Settings tab to download AI models",
       ],
       reqTitle: "SYSTEM REQUIREMENTS",
@@ -93,31 +95,98 @@ window.KAYCEE_HUB_DATA = {
       changelogTag: "LATEST",
       changelogDate: "29 Nov 2026",
       changelogSummary:
-        "Added CUDA GPU acceleration for Audio AI (BS-RoFormer/MDX-Net) & Bg Remover (BiRefNet), Settings AI Engine Manager, Fast Batch Pre-Comp & plain-text per-word opacity Auto Caption.",
+        "GitHub Release 1.2: Python AI media processing backend, frosted glass CEP panel with dynamic layout, Bg Remover, Auto Caption & CUDA GPU support.",
       changelogItems: [
         {
           type: "NEW",
-          text: "Local CUDA GPU acceleration for Audio AI (BS-RoFormer & MDX-Net) and Bg Remover (BiRefNet & IS-Net)",
+          text: "Added Python backend scripts & JS modules for AI-powered media processing (Audio AI, Bg Remover & Auto Caption)",
         },
         {
           type: "NEW",
-          text: "Built-in AI Engine Manager inside Settings tab with disk size monitoring & 1-click uninstall",
+          text: "Implemented CEP panel with frosted glass UI & dynamic mascot-aware layout",
+        },
+        {
+          type: "NEW",
+          text: "Added AI Image Background Remover with Python engine & automated PowerShell setup script for AI dependencies",
         },
         {
           type: "PERF",
-          text: "Fast batch Pre-Comp algorithm dramatically reduces loading time on heavy multi-layer comps",
+          text: "Integrated local AI audio separation engine with auto-importing stems & bundled FFmpeg",
+        },
+      ],
+      releases: [
+        {
+          tag: "1.2",
+          version: "v1.2",
+          badge: "LATEST",
+          date: "29 Nov 2026",
+          sortDate: "2026-11-29T13:46:28Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_script/releases/tag/1.2",
+          zipUrl: "https://github.com/maulfx/kaycee_script/archive/refs/tags/1.2.zip",
+          zipName: "kaycee_script-1.2.zip",
+          items: [
+            {
+              type: "NEW",
+              text: "Added Python backend scripts & JS modules for AI-powered media processing (Audio AI, Bg Remover & Auto Caption)",
+            },
+            {
+              type: "NEW",
+              text: "Implemented CEP panel with frosted glass UI & dynamic layout around mascot",
+            },
+            {
+              type: "NEW",
+              text: "Added AI Image Background Remover with Python engine & automated PowerShell setup script for AI dependencies",
+            },
+            {
+              type: "PERF",
+              text: "Integrated local AI audio separation engine with auto-importing stems & bundled FFmpeg",
+            },
+          ],
         },
         {
-          type: "FIX",
-          text: "Plain-text Auto Caption with per-word opacity animation inheriting your last active AE font",
+          tag: "1.1",
+          version: "v1.1",
+          badge: "RELEASE",
+          date: "14 Oct 2026",
+          sortDate: "2026-10-14T06:26:17Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_script/releases/tag/1.1",
+          zipUrl: "https://github.com/maulfx/kaycee_script/archive/refs/tags/1.1.zip",
+          zipName: "kaycee_script-1.1.zip",
+          items: [
+            {
+              type: "NEW",
+              text: "Added audio source separation with MDX-Net & BS-RoFormer models",
+            },
+            {
+              type: "NEW",
+              text: "Added 1-click auto setup engine for local Python & AI dependencies",
+            },
+          ],
+        },
+        {
+          tag: "1.0",
+          version: "v1.0",
+          badge: "INITIAL",
+          date: "01 Oct 2026",
+          sortDate: "2026-10-01T06:24:56Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_script/releases/tag/1.0",
+          zipUrl: "https://github.com/maulfx/kaycee_script/archive/refs/tags/1.0.zip",
+          zipName: "kaycee_script-1.0.zip",
+          items: [
+            {
+              type: "NEW",
+              text: "Initialized Kaycee CEP extension with ExtendScript backend & core UI assets",
+            },
+          ],
         },
       ],
     },
     {
       id: "kaycee-flow",
+      githubRepo: "maulfx/kaycee_flow",
       name: "Kaycee Flow",
       mobileTitle: "Kaycee\nFlow",
-      eyebrow: "KAYCEE STUDIO  ◇  AE EASING ENGINE · v1.5+",
+      eyebrow: "KAYCEE STUDIO  ◇  AE EASING ENGINE · v1.0",
       subtitle: "Multi-Model Keyframe Easing Graph & Live AE Playhead Sync",
       heroDesc:
         "Shape buttery-smooth speed ramps and motion curves in After Effects — Bézier, Elastic, Bounce, Steps & Multi-Anchor with Live Playhead Sync.",
@@ -125,39 +194,40 @@ window.KAYCEE_HUB_DATA = {
         "Visual easing curve controller supporting Bézier, Elastic, Bounce, Steps & Multi-Anchor paths with real-time AE Playhead Sync.",
       detailDesc:
         "Shape buttery-smooth speed ramps and motion curves directly inside After Effects. Supports Bézier, Elastic, Bounce, Steps, and Custom Multi-Anchor paths with real-time Playhead Sync.",
-      version: "v1.5+",
-      versionBadge: "v1.5+ ACTIVE",
+      version: "v1.0",
+      versionBadge: "v1.0 RELEASE",
       size: "GitHub .ZIP",
-      verSize: "v1.5+ · GitHub .ZIP",
-      fileName: "Kaycee_Flow_v1.5.zip",
+      verSize: "v1.0 · GitHub .ZIP",
+      fileName: "Kaycee_Flow_v1.0.zip",
       category: "ae",
       platformLabel: "AE Easing Extension",
       packageBadge: "AE EASING .ZIP",
       compat: "Windows / macOS · AE CC 2020 – 2025",
       pillColor: "plum-muted",
-      quickLabel: "Kaycee Flow · v1.5 (.zip)",
+      quickLabel: "Kaycee Flow · v1.0 (.zip)",
       quickIcon: "download",
       primaryCta: "↓ Download .zip",
-      heroCta: "↓ Download v1.5 (.zip)",
-      detailCta: "↓ Download Kaycee Flow v1.5 (.zip)",
+      heroCta: "↓ Download v1.0 (.zip)",
+      detailCta: "↓ Download Kaycee Flow v1.0 (.zip)",
       secondaryCta: "GitHub ↗",
       actionType: "download",
-      downloadUrl: "https://github.com/maulfx/kaycee_flow/archive/refs/heads/main.zip",
+      downloadUrl: "https://github.com/maulfx/kaycee_flow/archive/refs/tags/1.0.zip",
       repoUrl: "https://github.com/maulfx/kaycee_flow",
+      releasesUrl: "https://github.com/maulfx/kaycee_flow/releases",
       buildNote:
-        "Direct GitHub ZIP · Supports Landscape Bento & Compact Docked AE Panel layouts",
+        "GitHub Release Tag 1.0 (29 Nov 2026) · Direct ZIP · Landscape Bento & Docked AE Panel",
       previewImage: "assets/previews/ui-kaycee-flow.png",
       previewBg: "#D4E4F4",
       previewCaption: "1440 × 992 Retina Capture · Latest Kaycee Flow Panel",
       stageStyle: "fit",
       chips: ["Live Playhead Sync", "5 Curve Models", "Preset Library"],
       specs: [
-        { label: "PACKAGE TYPE", value: "GitHub .ZIP" },
+        { label: "GITHUB RELEASE", value: "v1.0 (Tag 1.0)" },
         { label: "CURVE MODELS", value: "5 Physics Engines" },
         { label: "OUTPUT MODE", value: "Bake & Expression" },
       ],
       mobileSpecs: [
-        { label: "FORMAT", value: "GitHub .ZIP" },
+        { label: "RELEASE", value: "v1.0 .ZIP" },
         { label: "HOST", value: "AE 2020+" },
         { label: "MODELS", value: "5 Curves" },
       ],
@@ -187,7 +257,7 @@ window.KAYCEE_HUB_DATA = {
       sectionRightTitle: "Installation & Requirements",
       setupPill: "4-STEP SETUP",
       setupSteps: [
-        "1. Download Kaycee_Flow_v1.5.zip from GitHub",
+        "1. Download Kaycee_Flow_v1.0.zip from GitHub Releases",
         "2. Extract folder to Adobe\\CEP\\extensions\\",
         "3. Enable PlayerDebugMode (1-click .REG)",
         "4. Open Window → Extensions → Kaycee Flow",
@@ -198,30 +268,57 @@ window.KAYCEE_HUB_DATA = {
         { key: "OS", value: "Windows 10/11 & macOS" },
         { key: "Footprint", value: "Ultra-light · No Python required" },
       ],
-      changelogTag: "ACTIVE",
-      changelogDate: "18 Nov 2026",
+      changelogTag: "LATEST",
+      changelogDate: "29 Nov 2026",
       changelogSummary:
-        "Introduced Live AE Playhead Sync bar with timecode tag, multi-model curve controller (Bézier, Elastic, Bounce, Steps, Multi-Anchor) and Bake/Expression export.",
+        "GitHub Release 1.0: Kaycee Bento frosted-glass UI theme, multi-model easing engines (Bézier, Elastic, Bounce, Steps, Custom) & Live AE Playhead Sync.",
       changelogItems: [
         {
           type: "NEW",
-          text: "Live AE Playhead Sync bar with golden timecode badge synced to selected keyframe range",
+          text: "Added Kaycee Bento frosted-glass UI theme (kaycee-bento.css) & multi-model engine scripts (kaycee_engines_ui.js)",
         },
         {
           type: "NEW",
-          text: "Expanded 5-model easing engine: Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor Path",
+          text: "Created redesigned panel HTML structure supporting Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor paths",
         },
         {
-          type: "PERF",
-          text: "Smooth 60FPS interactive curve canvas with Bake & Expression toggle + User Curves presets",
+          type: "NEW",
+          text: "Initialized Kaycee Flow CEP extension manifest, Live AE Playhead Sync & Bake/Expression engine",
+        },
+      ],
+      releases: [
+        {
+          tag: "1.0",
+          version: "v1.0",
+          badge: "LATEST",
+          date: "29 Nov 2026",
+          sortDate: "2026-11-29T13:45:37Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_flow/releases/tag/1.0",
+          zipUrl: "https://github.com/maulfx/kaycee_flow/archive/refs/tags/1.0.zip",
+          zipName: "kaycee_flow-1.0.zip",
+          items: [
+            {
+              type: "NEW",
+              text: "Added Kaycee Bento frosted-glass UI theme (kaycee-bento.css) & multi-model engine scripts (kaycee_engines_ui.js)",
+            },
+            {
+              type: "NEW",
+              text: "Created redesigned panel HTML structure supporting Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor paths",
+            },
+            {
+              type: "NEW",
+              text: "Initialized Kaycee Flow CEP extension manifest, Live AE Playhead Sync & Bake/Expression engine",
+            },
+          ],
         },
       ],
     },
     {
       id: "kaycee-checker",
+      githubRepo: "maulfx/kaycee_checker_bot",
       name: "Kaycee Checker",
       mobileTitle: "Kaycee\nChecker",
-      eyebrow: "KAYCEE STUDIO  ◇  TELEGRAM ANALYZER BOT · v2.1",
+      eyebrow: "KAYCEE STUDIO  ◇  TELEGRAM ANALYZER BOT · main",
       subtitle: "TikTok Video Analyzer, VQ Compression Scorer & HD Downloader Bot",
       heroDesc:
         "Inspect any TikTok upload directly inside Telegram — HD visual infographic cards, codec/FPS/bitrate stats, VQ Score & Original HD downloads.",
@@ -229,10 +326,10 @@ window.KAYCEE_HUB_DATA = {
         "Instant Telegram bot generating HD visual infographic cards with codec/FPS/bitrate stats, Phone vs Browser tier & VQ Score.",
       detailDesc:
         "Inspect any TikTok upload directly inside Telegram. Generates a high-resolution visual infographic card detailing codec (AV1/HEVC/H.264), FPS, bitrate, Phone/Browser tier, and VQ Score.",
-      version: "v2.1",
-      versionBadge: "v2.1 LIVE",
+      version: "main",
+      versionBadge: "LIVE · main",
       size: "Cloud Bot",
-      verSize: "v2.1 · @kayceechekerbot",
+      verSize: "main · @kayceechekerbot",
       fileName: "@kayceechekerbot",
       category: "telegram",
       platformLabel: "Telegram Bot",
@@ -248,20 +345,21 @@ window.KAYCEE_HUB_DATA = {
       actionType: "external",
       downloadUrl: "https://t.me/kayceechekerbot",
       repoUrl: "https://github.com/maulfx/kaycee_checker_bot",
+      releasesUrl: "https://github.com/maulfx/kaycee_checker_bot/commits/main",
       buildNote:
-        "24/7 Live Bot (@kayceechekerbot) · Multi-Engine Fallback · Zero Watermark",
+        "Live Bot (@kayceechekerbot) · GitHub main (df626dd · 15 Oct 2026) · Direct TikTok CDN",
       previewImage: "assets/previews/ui-kaycee-checker.jpg",
       previewBg: "#17212B",
       previewCaption: "521 × 662 Real Telegram Bot UI · Inline Menu & Multi-Res DL",
       stageStyle: "checker",
       chips: ["576p–Original + MP3", "Shazam & Preview", "Check & VQ Score"],
       specs: [
-        { label: "PLATFORM", value: "Telegram Cloud" },
+        { label: "GITHUB BRANCH", value: "main (df626dd)" },
         { label: "ENGINE", value: "Python 3.11 Async" },
         { label: "DOWNLOADS", value: "Original HD + MP3" },
       ],
       mobileSpecs: [
-        { label: "INSTALL", value: "None" },
+        { label: "BRANCH", value: "main · Live" },
         { label: "OUTPUT", value: "HD Card" },
         { label: "ENGINE", value: "VQ Score" },
       ],
@@ -302,26 +400,62 @@ window.KAYCEE_HUB_DATA = {
         { key: "/start", value: "Initialize bot & show quick help" },
         { key: "Send URL", value: "Auto-analyze & show inline download menu" },
       ],
-      changelogTag: "LIVE",
-      changelogDate: "09 Nov 2026",
+      changelogTag: "LIVE BOT",
+      changelogDate: "15 Oct 2026",
       changelogSummary:
-        "Upgraded HD Visual Infographic renderer, VQ Compression Score rating, AV1/HEVC/H.264 stream inspector & multi-engine fallback downloader.",
+        "GitHub main (df626dd): Improved TikTok stream resolution filtering, FPS detection & tier calculation, descriptive filenames, and direct origin CDN downloads.",
       changelogItems: [
         {
-          type: "NEW",
-          text: "1200×700 HD Visual Infographic Card with VQ Compression Score gauge & Mobile/Web tiers",
+          type: "FIX",
+          text: "Improved stream resolution filtering and classification logic for TikTok videos (df626dd)",
         },
         {
           type: "PERF",
-          text: "Multi-engine async fallback pipeline supporting AV1, HEVC & H.264 stream inspection",
+          text: "Refactored video quality tier, FPS detection/propagation, stream deduplication & bitrate parsing (ed81717 · 24f51e6)",
+        },
+        {
+          type: "NEW",
+          text: "Generated descriptive video filenames from video title & hashtags + prioritized direct TikTok CDN master stream with send_document fallback (e486f59 · afa9b2c)",
+        },
+      ],
+      releases: [
+        {
+          tag: "main",
+          version: "main (df626dd)",
+          badge: "LIVE BOT",
+          date: "15 Oct 2026",
+          sortDate: "2026-10-15T12:00:00Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_checker_bot/commits/main",
+          zipUrl: "https://t.me/kayceechekerbot",
+          zipName: "@kayceechekerbot",
+          isExternal: true,
+          items: [
+            {
+              type: "FIX",
+              text: "Improved stream resolution filtering and classification logic for TikTok videos (df626dd)",
+            },
+            {
+              type: "PERF",
+              text: "Refactored video quality tier, FPS detection/propagation, stream deduplication & bitrate parsing (ed81717 · 24f51e6 · 8a212bd)",
+            },
+            {
+              type: "NEW",
+              text: "Generated descriptive video filenames based on title & hashtags (e486f59)",
+            },
+            {
+              type: "NEW",
+              text: "Prioritized direct TikTok origin CDN uncompressed master stream extraction with send_document fallback (afa9b2c · 72c4350)",
+            },
+          ],
         },
       ],
     },
     {
       id: "kaycee-uploud",
+      githubRepo: "maulfx/kaycee_uploud",
       name: "Kaycee Uploud",
       mobileTitle: "Kaycee\nUploud",
-      eyebrow: "KAYCEE STUDIO  ◇  CHROME EXTENSION · v1.1 BETA",
+      eyebrow: "KAYCEE STUDIO  ◇  CHROME EXTENSION · v1.1.0-beta",
       subtitle: "60FPS Lossless TikTok Upload Manager & Multi-Account Studio",
       heroDesc:
         "Chrome Manifest V3 extension bypassing 576p browser canvas compression, enabling Auto HQ 60FPS uploads, Analyst FYP & KEcho detector.",
@@ -329,39 +463,40 @@ window.KAYCEE_HUB_DATA = {
         "Chrome Manifest V3 extension bypassing 576p canvas compression, enabling Auto HQ upload, KEcho detector & Analyst FYP.",
       detailDesc:
         "Chrome Manifest V3 extension crafted for 60FPS anime & motion editors. Bypasses 576p browser canvas compression, forces Auto High-Quality uploads, and packs Analyst FYP + KEcho music detector.",
-      version: "v1.1-b",
-      versionBadge: "v1.1 BETA",
+      version: "v1.1.0-beta",
+      versionBadge: "v1.1.0-BETA",
       size: "GitHub .ZIP",
-      verSize: "v1.1-b · GitHub .ZIP",
-      fileName: "Kaycee_Uploud_v1.1.zip",
+      verSize: "v1.1.0-beta · GitHub .ZIP",
+      fileName: "Kaycee_Uploud_v1.1.0-beta.zip",
       category: "chrome",
       platformLabel: "Chrome Extension",
       packageBadge: "CHROME MV3 .ZIP",
       compat: "Chrome · Edge · Brave (Manifest V3)",
       pillColor: "plum-royal",
-      quickLabel: "Kaycee Uploud · v1.1 (.zip)",
+      quickLabel: "Kaycee Uploud · v1.1.0-beta (.zip)",
       quickIcon: "download",
       primaryCta: "↓ Download .zip",
-      heroCta: "↓ Download v1.1 (.zip)",
+      heroCta: "↓ Download v1.1.0-beta (.zip)",
       detailCta: "↓ Download Kaycee Uploud (.zip)",
       secondaryCta: "GitHub ↗",
       actionType: "download",
       downloadUrl: "https://github.com/maulfx/kaycee_uploud/archive/refs/heads/main.zip",
       repoUrl: "https://github.com/maulfx/kaycee_uploud",
+      releasesUrl: "https://github.com/maulfx/kaycee_uploud/releases",
       buildNote:
-        "Build v1.1-beta · Zero external tracking · Local Base64 avatar cache",
+        "GitHub Release v1.1.0-beta + latest main (03 Oct 2026) · 100% Local Base64 avatar cache",
       previewImage: "assets/previews/ui-kaycee-uploud.png",
       previewBg: "#1B1426",
       previewCaption: "640 × 960 Retina Capture · Liquid Glass Chrome Popup",
       stageStyle: "uploud",
       chips: ["60FPS Bypass", "KEcho & Analyst FYP", "100% Local Privacy"],
       specs: [
-        { label: "PACKAGE TYPE", value: "Unpacked .ZIP" },
+        { label: "GITHUB RELEASE", value: "v1.1.0-beta" },
         { label: "PRIVACY", value: "100% Local Data" },
         { label: "BROWSERS", value: "Chrome/Edge/Brave" },
       ],
       mobileSpecs: [
-        { label: "SIZE", value: "1.8 MB" },
+        { label: "RELEASE", value: "v1.1.0-beta" },
         { label: "FORMAT", value: "Chrome MV3" },
         { label: "PRIVACY", value: "100% Local" },
       ],
@@ -391,7 +526,7 @@ window.KAYCEE_HUB_DATA = {
       sectionRightTitle: "Load Unpacked Setup",
       setupPill: "4-STEP SETUP",
       setupSteps: [
-        "1. Download & unzip Kaycee_Uploud_v1.1.zip",
+        "1. Download & unzip Kaycee_Uploud_v1.1.0-beta.zip",
         "2. Visit chrome://extensions in your browser",
         "3. Toggle Developer Mode ON (top-right)",
         "4. Click Load Unpacked → pick folder",
@@ -403,17 +538,67 @@ window.KAYCEE_HUB_DATA = {
         { key: "Privacy", value: "100% Local Storage · No login" },
       ],
       changelogTag: "BETA",
-      changelogDate: "02 Nov 2026",
+      changelogDate: "03 Oct 2026",
       changelogSummary:
-        "Bypass 576p canvas re-encoding for 60FPS uploads, Auto High-Quality Switch, KEcho Music Detector, Analyst FYP & Base64 Multi-Account Cache.",
+        "GitHub Release v1.1.0-beta + main updates: Dynamic Base64 avatar cache, multi-account support, Kaycee_AnalystFYP real-time engine & optimized FAB styling.",
       changelogItems: [
         {
           type: "NEW",
-          text: "60FPS Force 576p canvas bypass, Auto High-Quality Switch & Liquid Glass Chrome Popup UI",
+          text: "Dynamic Avatar Cache (local Base64) & isolated multi-account support persisting across TikTok Studio / Creator Center",
         },
         {
           type: "NEW",
-          text: "Integrated Analyst FYP algorithm score predictor & KEcho Shazam-style music detector",
+          text: "Integrated Kaycee_AnalystFYP real-time engine with bilingual support & restored all popup handlers (9dda43c · 68d53b8)",
+        },
+        {
+          type: "PERF",
+          text: "Optimized avatar scanning performance, CSS transform FAB dragging & updated UI theme styling (0c792fe)",
+        },
+      ],
+      releases: [
+        {
+          tag: "v1.1.0-beta",
+          version: "v1.1.0-beta",
+          badge: "BETA",
+          date: "03 Oct 2026",
+          sortDate: "2026-10-03T07:47:39Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_uploud/releases/tag/v1.1.0-beta",
+          zipUrl: "https://github.com/maulfx/kaycee_uploud/archive/refs/tags/v1.1.0-beta.zip",
+          zipName: "kaycee_uploud-v1.1.0-beta.zip",
+          items: [
+            {
+              type: "NEW",
+              text: "Dynamic Avatar Cache (local Base64) & isolated multi-account support persisting across TikTok Studio / Creator Center",
+            },
+            {
+              type: "NEW",
+              text: "Integrated Kaycee_AnalystFYP real-time engine with bilingual support & restored popup handlers (9dda43c · 68d53b8)",
+            },
+            {
+              type: "PERF",
+              text: "Optimized avatar scanning performance, smooth CSS-transform FAB dragging & updated UI theme styling (0c792fe)",
+            },
+            {
+              type: "FIX",
+              text: "Improved active video playback detection on For You & TikTok feed pages",
+            },
+          ],
+        },
+        {
+          tag: "v1.0.0",
+          version: "v1.0.0",
+          badge: "LEGACY",
+          date: "29 Sep 2026",
+          sortDate: "2026-09-29T07:47:16Z",
+          releaseUrl: "https://github.com/maulfx/kaycee_uploud/releases/tag/v1.0.0",
+          zipUrl: "https://github.com/maulfx/kaycee_uploud/archive/refs/tags/v1.0.0.zip",
+          zipName: "kaycee_uploud-v1.0.0.zip",
+          items: [
+            {
+              type: "NEW",
+              text: "Initial release with 60FPS TikTok upload bypass, Liquid Glass UI & HD downloader (95c9241)",
+            },
+          ],
         },
       ],
     },
@@ -426,8 +611,8 @@ window.KAYCEE_HUB_DATA = {
       steps: [
         {
           num: "01",
-          title: "Download .ZIP Archive from GitHub",
-          desc: "Click Download .zip on Kaycee Kit or Kaycee Flow above to grab the latest package directly from GitHub.",
+          title: "Download .ZIP Release from GitHub",
+          desc: "Click Download .zip on Kaycee Kit (v1.2) or Kaycee Flow (v1.0) above to grab the official package directly from GitHub Releases.",
         },
         {
           num: "02",
@@ -442,7 +627,7 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "04",
           title: "Launch Inside After Effects",
-          desc: "Restart AE → Window → Extensions → Kaycee Kit / Kaycee Flow. For AI modules in Kaycee Kit, download models once via Settings.",
+          desc: "Restart AE → Window → Extensions → Kaycee / Kaycee Flow. For AI modules in Kaycee Kit, download models once via Settings.",
         },
       ],
       helperPill: "DEBUG MODE & PATH HELPER",
@@ -469,7 +654,7 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "01",
           title: "Download & Extract ZIP Archive",
-          desc: "Grab Kaycee_Uploud_v1.1.zip and extract it to a permanent folder (e.g. D:\\Extensions\\Kaycee_Uploud).",
+          desc: "Grab Kaycee_Uploud_v1.1.0-beta.zip from GitHub and extract it to a permanent folder (e.g. D:\\Extensions\\Kaycee_Uploud).",
         },
         {
           num: "02",
@@ -484,7 +669,7 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "04",
           title: "Load Unpacked & Pin Extension",
-          desc: "Click Load Unpacked → select the extracted folder containing manifest.json, then pin Kaycee :3 to your toolbar.",
+          desc: "Click Load Unpacked → select the extracted folder containing manifest.json, then pin Kaycee Studio to your toolbar.",
         },
       ],
       helperPill: "CHROME MV3 QUICK TIP",
@@ -559,7 +744,7 @@ window.KAYCEE_HUB_DATA = {
     },
     {
       q: "Bagaimana cara update ke versi terbaru tanpa menghapus preset?",
-      a: "Timpa langsung folder extension dengan isi file .zip terbaru dari GitHub. Preset kurva Kaycee Flow dan model AI Kaycee Kit disimpan terpisah sehingga seluruh preset & engine kamu tetap aman.",
+      a: "Timpa langsung folder extension dengan isi file .zip terbaru dari GitHub Releases. Preset kurva Kaycee Flow dan model AI Kaycee Kit disimpan terpisah sehingga seluruh preset & engine kamu tetap aman.",
     },
     {
       q: "Apakah Kaycee Uploud butuh login akun atau kirim data ke server?",

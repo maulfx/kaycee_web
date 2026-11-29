@@ -313,30 +313,81 @@
   }
 
   // =========================================================================
-  // 5. CHANGELOG & RELEASE ARCHIVE
+  // 5. CHANGELOG & GITHUB VERSION ARCHIVE
   // =========================================================================
-  function renderChangelog() {
-    const list =
+  function getAllChangelogEntries() {
+    const entries = [];
+    const targetApps =
       currentChangelog === "all"
         ? apps
         : apps.filter((a) => a.id === currentChangelog);
 
-    $("#changelogStack").innerHTML = list
-      .map(
-        (app) => `
+    targetApps.forEach((app) => {
+      const rels = Array.isArray(app.releases) && app.releases.length
+        ? app.releases
+        : [
+            {
+              tag: app.version,
+              version: app.version,
+              badge: app.changelogTag,
+              date: app.changelogDate,
+              sortDate: "2026-01-01T00:00:00Z",
+              releaseUrl: app.releasesUrl || app.repoUrl,
+              zipUrl: app.downloadUrl,
+              zipName: app.fileName,
+              isExternal: app.actionType === "external",
+              items: app.changelogItems || [],
+            },
+          ];
+
+      rels.forEach((rel, idx) => {
+        entries.push({ app, rel, isLatestForApp: idx === 0 });
+      });
+    });
+
+    // When showing All Apps, sort chronologically newest first (real GitHub dates)
+    if (currentChangelog === "all") {
+      entries.sort((a, b) =>
+        String(b.rel.sortDate || "").localeCompare(String(a.rel.sortDate || ""))
+      );
+    }
+    return entries;
+  }
+
+  function renderChangelog() {
+    const entries = getAllChangelogEntries();
+
+    $("#changelogStack").innerHTML = entries
+      .map(({ app, rel, isLatestForApp }) => {
+        const ghLabel = rel.isExternal ? "GitHub Commits ↗" : `GitHub Tag ${rel.tag} ↗`;
+        const dlBtnHtml = rel.isExternal
+          ? `<a href="${rel.zipUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-ink changelog-dl-btn">↗ Open ${rel.zipName}</a>`
+          : isLatestForApp
+          ? `<button type="button" class="btn btn-outline-ink changelog-dl-btn" data-download="${app.id}">↓ ${rel.zipName}</button>`
+          : `<a href="${rel.zipUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-ink changelog-dl-btn">↓ ${rel.zipName}</a>`;
+
+        return `
         <article class="changelog-card">
           <div class="changelog-top">
             <div class="changelog-left">
-              <span class="changelog-app-pill ${app.pillColor}">${app.name}  ${app.version}</span>
-              <span class="badge badge-blush">${app.changelogTag}</span>
-              <span class="changelog-date">${app.changelogDate}</span>
+              <span class="changelog-app-pill ${app.pillColor}">${app.name}  ${rel.version}</span>
+              <span class="badge badge-blush">${rel.badge}</span>
+              <span class="changelog-date">${rel.date}</span>
             </div>
-            <button type="button" class="btn btn-outline-ink changelog-dl-btn" data-download="${app.id}">
-              ${app.actionType === "external" ? "↗ Open Live Bot" : `↓ ${app.fileName}`}
-            </button>
+            <div class="changelog-actions">
+              <a
+                href="${rel.releaseUrl || app.repoUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="changelog-gh-link"
+              >
+                ${ghLabel}
+              </a>
+              ${dlBtnHtml}
+            </div>
           </div>
           <ul class="changelog-bullets">
-            ${app.changelogItems
+            ${(rel.items || [])
               .map(
                 (it) => `
                 <li>
@@ -348,9 +399,139 @@
               .join("")}
           </ul>
         </article>
-      `
-      )
+      `;
+      })
       .join("");
+  }
+
+  function syncBentoPreviewVersions() {
+    const kit = getApp("kaycee-kit");
+    const flow = getApp("kaycee-flow");
+    const kitEl = $("#bentoVerKit");
+    const flowEl = $("#bentoVerFlow");
+    if (kitEl && kit) kitEl.textContent = `${kit.version} · .zip`;
+    if (flowEl && flow) flowEl.textContent = `${flow.version} · .zip`;
+  }
+
+  // Optional live GitHub Releases sync (cached 15 min in sessionStorage, silent fallback offline)
+  function formatReleaseDate(isoStr) {
+    try {
+      const d = new Date(isoStr);
+      if (isNaN(d.getTime())) return "";
+      const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const day = String(d.getUTCDate()).padStart(2, "0");
+      return `${day} ${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
+    } catch {
+      return "";
+    }
+  }
+
+  function parseGitHubReleaseNotes(body, fallbackTitle) {
+    const lines = String(body || "")
+      .split(/\r?\n/)
+      .map((l) => l.replace(/^[\s\-*•]+/, "").trim())
+      .filter((l) => l && !l.startsWith("#") && l.length > 3);
+    if (!lines.length) {
+      return [{ type: "NEW", text: fallbackTitle || "Official GitHub release package" }];
+    }
+    return lines.slice(0, 5).map((line) => {
+      const low = line.toLowerCase();
+      let type = "NEW";
+      if (low.startsWith("fix") || low.includes("bug") || low.includes("perbaikan")) type = "FIX";
+      else if (low.startsWith("perf") || low.includes("optim") || low.includes("refactor")) type = "PERF";
+      return { type, text: line.replace(/\*\*/g, "") };
+    });
+  }
+
+  async function syncGitHubReleases() {
+    const CACHE_KEY = "kaycee_studio_gh_sync_v1";
+    const TTL_MS = 15 * 60 * 1000;
+    let cached = null;
+    try {
+      const raw = sessionStorage.getItem(CACHE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && Date.now() - parsed.ts < TTL_MS) cached = parsed.data;
+      }
+    } catch {}
+
+    const repoData = cached || {};
+    if (!cached) {
+      let anySuccess = false;
+      await Promise.all(
+        apps.map(async (app) => {
+          if (!app.githubRepo) return;
+          try {
+            const res = await fetch(
+              `https://api.github.com/repos/${app.githubRepo}/releases?per_page=5`,
+              { headers: { Accept: "application/vnd.github+json" } }
+            );
+            if (!res.ok) return;
+            const list = await res.json();
+            if (Array.isArray(list) && list.length > 0) {
+              repoData[app.id] = list;
+              anySuccess = true;
+            }
+          } catch {}
+        })
+      );
+      if (anySuccess) {
+        try {
+          sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ts: Date.now(), data: repoData }));
+        } catch {}
+      }
+    }
+
+    let changed = false;
+    apps.forEach((app) => {
+      const ghList = repoData[app.id];
+      if (!Array.isArray(ghList) || !ghList.length) return;
+
+      const latest = ghList[0];
+      const tag = String(latest.tag_name || "").trim();
+      if (!tag) return;
+      const ver = tag.startsWith("v") ? tag : `v${tag}`;
+      const existingTags = new Set((app.releases || []).map((r) => r.tag));
+
+      // Only override if GitHub has a newer tag than our built-in snapshot
+      if (!existingTags.has(tag)) {
+        const dateStr = formatReleaseDate(latest.published_at || latest.created_at) || app.changelogDate;
+        const zipUrl = `https://github.com/${app.githubRepo}/archive/refs/tags/${encodeURIComponent(tag)}.zip`;
+        const zipName = `${app.githubRepo.split("/")[1]}-${tag}.zip`;
+        const newRel = {
+          tag,
+          version: ver,
+          badge: latest.prerelease ? "BETA" : "LATEST",
+          date: dateStr,
+          sortDate: latest.published_at || latest.created_at || new Date().toISOString(),
+          releaseUrl: latest.html_url || `https://github.com/${app.githubRepo}/releases/tag/${encodeURIComponent(tag)}`,
+          zipUrl,
+          zipName,
+          items: parseGitHubReleaseNotes(latest.body, latest.name),
+        };
+        if (Array.isArray(app.releases) && app.releases.length && app.releases[0].badge === "LATEST") {
+          app.releases[0].badge = "RELEASE";
+        }
+        app.releases = [newRel, ...(app.releases || [])];
+        app.version = ver;
+        app.versionBadge = latest.prerelease ? `${ver.toUpperCase()}` : `${ver} RELEASE`;
+        app.verSize = `${ver} · GitHub .ZIP`;
+        app.quickLabel = `${app.name} · ${ver} (.zip)`;
+        app.heroCta = `↓ Download ${ver} (.zip)`;
+        app.detailCta = `↓ Download ${app.name} ${ver} (.zip)`;
+        app.fileName = `${app.name.replace(/\s+/g, "_")}_${ver}.zip`;
+        if (app.actionType !== "external") app.downloadUrl = zipUrl;
+        changed = true;
+      }
+    });
+
+    if (changed) {
+      updateHeroSlide(currentHeroIdx, false);
+      syncBentoPreviewVersions();
+      renderQuickDownloads();
+      renderCatalog();
+      renderChangelog();
+    }
   }
 
   // =========================================================================
@@ -822,10 +1003,12 @@
 
   // Initial render
   updateHeroSlide(0, false);
+  syncBentoPreviewVersions();
   renderQuickDownloads();
   renderCatalog();
   renderInstallGuide();
   renderFaqs();
   renderChangelog();
   syncFromHash();
+  syncGitHubReleases();
 })();

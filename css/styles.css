@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Kaycee Hub — Columbina Edition Design System
+   Kaycee Studio — Design System
    Pixel-faithful implementation of Kaycee_Web_Redesign.figcraft
    ========================================================================== */
 
@@ -1606,6 +1606,35 @@ button {
   color: var(--subtle);
 }
 
+.changelog-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.changelog-gh-link {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1.2px solid var(--border);
+  background: var(--surface);
+  color: var(--subtle);
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 11.5px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+.changelog-gh-link:hover {
+  color: var(--ink);
+  border-color: var(--lavender);
+  background: var(--white);
+}
+
 .changelog-dl-btn {
   height: 36px;
   padding: 0 18px;
@@ -1740,18 +1769,6 @@ button {
 .footer-banner p {
   font-size: 12px;
   color: rgba(255, 248, 253, 0.9);
-}
-
-.footer-edition-pill {
-  height: 34px;
-  padding: 0 18px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.36);
-  display: inline-flex;
-  align-items: center;
-  font-size: 12px;
-  font-weight: 600;
 }
 
 /* ==========================================================================

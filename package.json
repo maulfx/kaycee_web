@@ -1,0 +1,14 @@
+{
+  "name": "kaycee-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-dist.mjs",
+    "dev": "npm run build && cf dev",
+    "deploy": "npm run build && cf deploy dist"
+  },
+  "devDependencies": {
+    "cf": "^1.0.0-rc.6"
+  }
+}
