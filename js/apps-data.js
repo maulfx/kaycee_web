@@ -12,11 +12,11 @@ window.KAYCEE_HUB_DATA = {
       eyebrow: "KAYCEE STUDIO  ◇  FEATURED RELEASE · v1.2",
       subtitle: "All-in-One After Effects Workflow & Local GPU AI Extension",
       heroDesc:
-        "All-in-One After Effects Extension with Local RTX GPU AI — fast batch Pre-Comp, Audio AI stem split, Bg Remover & Auto Caption.",
+        "All-in-One After Effects Extension with Local RTX GPU AI — batch Pre-Comp, Trim Remap, Active Comp auto-sync, Audio AI, BiRefNet & Auto Caption.",
       shortDesc:
-        "1-click Pre-Comp/Decomp/Invert, Comp Size & FPS presets, plus local RTX CUDA Audio AI, Bg Remover & Auto Caption.",
+        "Batch Pre-Comp/Decomp/Trim Remap, Live Active Comp sync, Comp presets, plus local CUDA Audio AI, BiRefNet Bg Remover & Auto Caption.",
       detailDesc:
-        "Download the official ZIP release from GitHub to unlock 1-click Pre-Comp, Decomp, Comp Presets, Anchor Point D-Pad, plus local CUDA Audio AI, Background Remover, and Whisper Auto Caption right inside After Effects.",
+        "Download the official release from GitHub to unlock Pre-Comp (custom prefix), Decomp, Invert, Trim Remap, Live Active Comp auto-sync, Anchor Point D-Pad, plus local CUDA Audio AI, BiRefNet 4K+ Background Remover, and editable faster-whisper Auto Caption inside After Effects.",
       version: "v1.2",
       versionBadge: "v1.2 RELEASE",
       size: "GitHub .ZIP",
@@ -25,7 +25,7 @@ window.KAYCEE_HUB_DATA = {
       category: "ae",
       platformLabel: "After Effects Ext",
       packageBadge: "AFTER EFFECTS .ZIP",
-      compat: "Windows 10/11 · AE CC 2020 – 2025",
+      compat: "Windows 10/11 · AE CC 2019 – 2026",
       pillColor: "lavender",
       quickLabel: "Kaycee Kit · v1.2 (.zip)",
       quickIcon: "download",
@@ -38,80 +38,80 @@ window.KAYCEE_HUB_DATA = {
       repoUrl: "https://github.com/maulfx/kaycee_script",
       releasesUrl: "https://github.com/maulfx/kaycee_script/releases",
       buildNote:
-        "GitHub Release Tag 1.2 (29 Nov 2026) · Direct ZIP · Includes Settings AI Engine Manager",
+        "GitHub Release Tag 1.2 + Updates (03 Dec 2026) · Direct ZIP · Includes Settings AI Engine Manager",
       previewImage: "assets/previews/ui-kaycee-kit.png",
       previewBg: "#CFE1F2",
       previewCaption: "1400 × 960 Retina Capture · Actual AE Panel",
       stageStyle: "fit",
-      chips: ["Audio AI (RoFormer)", "Bg Remover (BiRefNet)", "Auto Caption"],
+      chips: ["Audio AI (RoFormer)", "BiRefNet 4K+ Matte", "Editable Auto Caption"],
       specs: [
         { label: "GITHUB RELEASE", value: "v1.2 (Tag 1.2)" },
-        { label: "SUPPORTED AE", value: "CC 2020 – 2025" },
+        { label: "SUPPORTED AE", value: "CC 2019 – 2026" },
         { label: "ACCELERATION", value: "RTX CUDA / CPU" },
       ],
       mobileSpecs: [
         { label: "RELEASE", value: "v1.2 .ZIP" },
-        { label: "HOST", value: "AE 2020+" },
+        { label: "HOST", value: "AE 2019+" },
         { label: "GPU", value: "RTX CUDA" },
       ],
-      sectionLeftTitle: "What's Included in v1.2",
+      sectionLeftTitle: "What's Included in Kaycee Kit",
       features: [
         {
           num: "01",
-          title: "Fast Batch Pre-Comp & Comp Ops",
-          desc: "Optimized Pre-Comp, Decomp, Invert Selection, 1-click 16:9 / 9:16 Comp Size & FPS presets + D-Pad Anchor.",
+          title: "Comp Ops, Trim Remap & Live Sync",
+          desc: "Pre-Comp with custom prefix modal, Decomp, Invert, Trim Remap, custom Comp FPS/Size (+) presets, Anchor D-Pad & live Active Comp auto-sync.",
         },
         {
           num: "02",
           title: "Audio AI Stem Separation",
-          desc: "Separates vocals & instrumentals locally on NVIDIA RTX CUDA GPU via MDX-Net & BS-RoFormer.",
+          desc: "Separates vocals & instrumentals locally on NVIDIA RTX CUDA GPU via MDX-Net & BS-RoFormer with bundled FFmpeg and auto stem import.",
         },
         {
           num: "03",
-          title: "AI Background Remover",
-          desc: "High-precision subject alpha matting using IS-Net & BiRefNet imported cleanly into your AE timeline.",
+          title: "AI Background Remover (4K+)",
+          desc: "High-precision subject alpha matting using IS-Net & BiRefNet with 4K+ smart-scaling, imported cleanly into your AE timeline.",
         },
         {
           num: "04",
-          title: "Auto Caption + AE Font Sync",
-          desc: "Whisper transcription generating clean plain text with per-word opacity pop matching your active AE font.",
+          title: "Editable Auto Caption + Font Sync",
+          desc: "Local faster-whisper (small / large-v3-turbo) transcription with editable transcript box, Apply Edited & per-word opacity pop matching AE font.",
         },
       ],
       sectionRightTitle: "Installation & Requirements",
       setupPill: "5-STEP SETUP",
       setupSteps: [
         "1. Download Kaycee_Kit_v1.2.zip from GitHub Releases",
-        "2. Extract folder to Adobe\\CEP\\extensions\\",
+        "2. Extract folder to C:\\Program Files\\Common Files\\Adobe\\CEP\\extensions\\",
         "3. Run 1-click PlayerDebugMode .REG helper",
         "4. Open Window → Extensions → Kaycee",
-        "5. Open Settings tab to download AI models",
+        "5. Open Settings tab to run AI Engine Manager",
       ],
       reqTitle: "SYSTEM REQUIREMENTS",
       reqs: [
-        { key: "Host App", value: "Adobe After Effects CC 2020+" },
+        { key: "Host App", value: "Adobe After Effects CC 2019+" },
         { key: "OS", value: "Windows 10 / 11 (64-bit)" },
         { key: "GPU (AI)", value: "NVIDIA RTX CUDA · CPU fallback" },
       ],
       changelogTag: "LATEST",
-      changelogDate: "29 Nov 2026",
+      changelogDate: "03 Dec 2026",
       changelogSummary:
-        "GitHub Release 1.2: Python AI media processing backend, frosted glass CEP panel with dynamic layout, Bg Remover, Auto Caption & CUDA GPU support.",
+        "GitHub Release 1.2 + Dec Updates: Active Comp auto-sync, Trim Remap, custom FPS/Size presets, BiRefNet 4K+ smart-scaling, editable faster-whisper captions & AI Engine Manager.",
       changelogItems: [
         {
           type: "NEW",
-          text: "Added Python backend scripts & JS modules for AI-powered media processing (Audio AI, Bg Remover & Auto Caption)",
+          text: "Added Active Comp live auto-sync (Size, FPS & Anchor Point readout on panel focus/tab switch), Trim Remap & custom FPS/Size (+) presets",
         },
         {
           type: "NEW",
-          text: "Implemented CEP panel with frosted glass UI & dynamic mascot-aware layout",
+          text: "Upgraded Auto Caption with faster-whisper (small / large-v3-turbo), editable transcript box & Apply Edited + BiRefNet 4K+ Bg Remover",
         },
         {
           type: "NEW",
-          text: "Added AI Image Background Remover with Python engine & automated PowerShell setup script for AI dependencies",
+          text: "Implemented CEP panel with frosted glass UI, 20-band Tight Mascot Wrap & Settings AI Engine Manager (setup-engine.ps1)",
         },
         {
           type: "PERF",
-          text: "Integrated local AI audio separation engine with auto-importing stems & bundled FFmpeg",
+          text: "Integrated local RTX CUDA / CPU Audio AI (MDX-Net & BS-RoFormer) with auto-importing stems & bundled FFmpeg",
         },
       ],
       releases: [
@@ -127,19 +127,19 @@ window.KAYCEE_HUB_DATA = {
           items: [
             {
               type: "NEW",
-              text: "Added Python backend scripts & JS modules for AI-powered media processing (Audio AI, Bg Remover & Auto Caption)",
+              text: "Added Python backend scripts & JS modules for AI media processing (Audio AI, BiRefNet 4K+ Bg Remover & editable faster-whisper Auto Caption)",
             },
             {
               type: "NEW",
-              text: "Implemented CEP panel with frosted glass UI & dynamic layout around mascot",
+              text: "Implemented frosted glass CEP panel with 20-band Tight Mascot Wrap, Active Comp live sync, Trim Remap & custom Comp FPS/Size presets",
             },
             {
               type: "NEW",
-              text: "Added AI Image Background Remover with Python engine & automated PowerShell setup script for AI dependencies",
+              text: "Added Settings AI Engine Manager with automated PowerShell setup script (setup-engine.ps1) for local CUDA / CPU dependencies",
             },
             {
               type: "PERF",
-              text: "Integrated local AI audio separation engine with auto-importing stems & bundled FFmpeg",
+              text: "Integrated local AI audio separation engine (MDX-Net & BS-RoFormer) with auto-importing stems & bundled FFmpeg",
             },
           ],
         },
@@ -189,11 +189,11 @@ window.KAYCEE_HUB_DATA = {
       eyebrow: "KAYCEE STUDIO  ◇  AE EASING ENGINE · v1.0",
       subtitle: "Multi-Model Keyframe Easing Graph & Live AE Playhead Sync",
       heroDesc:
-        "Shape buttery-smooth speed ramps and motion curves in After Effects — Bézier, Elastic, Bounce, Steps & Multi-Anchor with Live Playhead Sync.",
+        "Shape buttery-smooth speed ramps and motion curves in After Effects — Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor with Live Playhead Sync.",
       shortDesc:
-        "Visual easing curve controller supporting Bézier, Elastic, Bounce, Steps & Multi-Anchor paths with real-time AE Playhead Sync.",
+        "Visual easing curve engine supporting Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor paths with Bake/Expression & Live AE Playhead Sync.",
       detailDesc:
-        "Shape buttery-smooth speed ramps and motion curves directly inside After Effects. Supports Bézier, Elastic, Bounce, Steps, and Custom Multi-Anchor paths with real-time Playhead Sync.",
+        "Shape buttery-smooth speed ramps and motion curves directly inside After Effects. Supports Bézier, Elastic, Bounce, Steps, and Custom Multi-Anchor paths with Bake & Expression export, preset library, 20-band Mascot Wrap, and real-time AE Playhead Sync.",
       version: "v1.0",
       versionBadge: "v1.0 RELEASE",
       size: "GitHub .ZIP",
@@ -202,7 +202,7 @@ window.KAYCEE_HUB_DATA = {
       category: "ae",
       platformLabel: "AE Easing Extension",
       packageBadge: "AE EASING .ZIP",
-      compat: "Windows / macOS · AE CC 2020 – 2025",
+      compat: "Windows / macOS · AE CC 2020 – 2026",
       pillColor: "plum-muted",
       quickLabel: "Kaycee Flow · v1.0 (.zip)",
       quickIcon: "download",
@@ -215,16 +215,16 @@ window.KAYCEE_HUB_DATA = {
       repoUrl: "https://github.com/maulfx/kaycee_flow",
       releasesUrl: "https://github.com/maulfx/kaycee_flow/releases",
       buildNote:
-        "GitHub Release Tag 1.0 (29 Nov 2026) · Direct ZIP · Landscape Bento & Docked AE Panel",
+        "GitHub Release Tag 1.0 + Docs (03 Dec 2026) · Direct ZIP · Landscape Bento & Docked AE Panel",
       previewImage: "assets/previews/ui-kaycee-flow.png",
       previewBg: "#D4E4F4",
       previewCaption: "1440 × 992 Retina Capture · Latest Kaycee Flow Panel",
       stageStyle: "fit",
-      chips: ["Live Playhead Sync", "5 Curve Models", "Preset Library"],
+      chips: ["Live Playhead Sync", "5 Curve Models", "Bake & Expression"],
       specs: [
         { label: "GITHUB RELEASE", value: "v1.0 (Tag 1.0)" },
         { label: "CURVE MODELS", value: "5 Physics Engines" },
-        { label: "OUTPUT MODE", value: "Bake & Expression" },
+        { label: "SUPPORTED AE", value: "CC 2020 – 2026" },
       ],
       mobileSpecs: [
         { label: "RELEASE", value: "v1.0 .ZIP" },
@@ -236,31 +236,31 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "01",
           title: "5 Motion Curve Models",
-          desc: "Switch seamlessly between Cubic Bézier, Elastic overshoot, Bounce physics, Steps hold-keys & Custom Multi-Anchor.",
+          desc: "Switch seamlessly between Cubic Bézier, Elastic overshoot, Bounce physics, Steps hold-keys & Custom Multi-Anchor paths.",
         },
         {
           num: "02",
           title: "Live AE Playhead Sync",
-          desc: "Visual golden playhead marker synced directly with your selected AE keyframe span and live timecode badge.",
+          desc: "Real-time golden playhead marker synced directly with your selected AE keyframe span and live composition timecode.",
         },
         {
           num: "03",
           title: "Bake or Expression Apply",
-          desc: "Apply clean native keyframe baking or non-destructive expressions in one click with Auto-Apply on release.",
+          desc: "Apply clean native keyframe baking or non-destructive expressions in one click with optional Auto-Apply on handle release.",
         },
         {
           num: "04",
-          title: "User Curves Preset Library",
-          desc: "Save, import, export, and organize your favorite velocity graphs with instant one-click preview playback.",
+          title: "Presets & Adaptive Bento UI",
+          desc: "Save, import, export User Curves with live dot preview playback, plus responsive docked or landscape Bento with 20-band Mascot Wrap.",
         },
       ],
       sectionRightTitle: "Installation & Requirements",
       setupPill: "4-STEP SETUP",
       setupSteps: [
         "1. Download Kaycee_Flow_v1.0.zip from GitHub Releases",
-        "2. Extract folder to Adobe\\CEP\\extensions\\",
+        "2. Extract folder to C:\\Program Files\\Common Files\\Adobe\\CEP\\extensions\\",
         "3. Enable PlayerDebugMode (1-click .REG)",
-        "4. Open Window → Extensions → Kaycee Flow",
+        "4. Open Window → Extensions → Flow",
       ],
       reqTitle: "SYSTEM REQUIREMENTS",
       reqs: [
@@ -269,21 +269,21 @@ window.KAYCEE_HUB_DATA = {
         { key: "Footprint", value: "Ultra-light · No Python required" },
       ],
       changelogTag: "LATEST",
-      changelogDate: "29 Nov 2026",
+      changelogDate: "03 Dec 2026",
       changelogSummary:
-        "GitHub Release 1.0: Kaycee Bento frosted-glass UI theme, multi-model easing engines (Bézier, Elastic, Bounce, Steps, Custom) & Live AE Playhead Sync.",
+        "GitHub Release 1.0 + Docs Update: Kaycee Bento frosted-glass UI theme, 5 easing engines (Bézier, Elastic, Bounce, Steps, Custom), 20-band Mascot Wrap & Live AE Playhead Sync.",
       changelogItems: [
         {
           type: "NEW",
-          text: "Added Kaycee Bento frosted-glass UI theme (kaycee-bento.css) & multi-model engine scripts (kaycee_engines_ui.js)",
+          text: "Added Kaycee Bento frosted-glass UI theme (kaycee-bento.css), 20-band Mascot Wrap & multi-model engine scripts (kaycee_engines_ui.js)",
         },
         {
           type: "NEW",
-          text: "Created redesigned panel HTML structure supporting Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor paths",
+          text: "Created redesigned panel HTML structure supporting Bézier, Elastic, Bounce, Steps & Custom Multi-Anchor paths with User Curves library",
         },
         {
           type: "NEW",
-          text: "Initialized Kaycee Flow CEP extension manifest, Live AE Playhead Sync & Bake/Expression engine",
+          text: "Initialized Kaycee Flow CEP extension manifest (Window → Extensions → Flow), Live AE Playhead Sync & Bake/Expression engine",
         },
       ],
       releases: [
@@ -299,7 +299,7 @@ window.KAYCEE_HUB_DATA = {
           items: [
             {
               type: "NEW",
-              text: "Added Kaycee Bento frosted-glass UI theme (kaycee-bento.css) & multi-model engine scripts (kaycee_engines_ui.js)",
+              text: "Added Kaycee Bento frosted-glass UI theme (kaycee-bento.css), 20-band Mascot Wrap & multi-model engine scripts (kaycee_engines_ui.js)",
             },
             {
               type: "NEW",
@@ -307,7 +307,7 @@ window.KAYCEE_HUB_DATA = {
             },
             {
               type: "NEW",
-              text: "Initialized Kaycee Flow CEP extension manifest, Live AE Playhead Sync & Bake/Expression engine",
+              text: "Initialized Kaycee Flow CEP extension manifest (Window → Extensions → Flow), Live AE Playhead Sync & Bake/Expression engine",
             },
           ],
         },
@@ -321,11 +321,11 @@ window.KAYCEE_HUB_DATA = {
       eyebrow: "KAYCEE STUDIO  ◇  TELEGRAM ANALYZER BOT · main",
       subtitle: "TikTok Video Analyzer, VQ Compression Scorer & HD Downloader Bot",
       heroDesc:
-        "Inspect any TikTok upload directly inside Telegram — HD visual infographic cards, codec/FPS/bitrate stats, VQ Score & Original HD downloads.",
+        "Inspect any TikTok upload directly inside Telegram — HD infographic cards, codec/FPS/bitrate stats, VQ Score, Shazam lookup & Original HD downloads.",
       shortDesc:
-        "Instant Telegram bot generating HD visual infographic cards with codec/FPS/bitrate stats, Phone vs Browser tier & VQ Score.",
+        "Telegram bot generating HD visual infographic cards with codec/FPS/bitrate, Phone vs Browser tier, VQ Score, Shazam & multi-res downloads.",
       detailDesc:
-        "Inspect any TikTok upload directly inside Telegram. Generates a high-resolution visual infographic card detailing codec (AV1/HEVC/H.264), FPS, bitrate, Phone/Browser tier, and VQ Score.",
+        "Inspect any TikTok upload directly inside Telegram. Generates a high-resolution visual infographic card detailing codec (AV1/HEVC/H.264), FPS, bitrate, Phone/Browser tier, region flag, shadowban status, VQ Score, plus Shazam lookup & watermark-free downloads.",
       version: "main",
       versionBadge: "LIVE · main",
       size: "Cloud Bot",
@@ -377,22 +377,22 @@ window.KAYCEE_HUB_DATA = {
         },
         {
           num: "03",
-          title: "Deep Stream Telemetry",
-          desc: "Reads exact resolution, AV1 / HEVC / H.264 codec, frame rate (30/60FPS), bitrate & shadowban status.",
+          title: "Deep Stream Telemetry & Region",
+          desc: "Reads Phone/Browser tier, AV1/HEVC/H.264 codec, FPS, bitrate, country flag, shadowban status & expandable stream URLs.",
         },
         {
           num: "04",
-          title: "Multi-Res & Audio Grabber",
-          desc: "Download watermark-free Original HD MP4, 576p/720p/1080p tiers, or extract crisp MP3 audio in one tap.",
+          title: "Multi-Res, MP3, Shazam & Recheck",
+          desc: "Grab watermark-free 576p/720p/1080p/Original HD MP4 or MP3, identify songs via Shazam, preview clips, and Recheck in-place.",
         },
       ],
       sectionRightTitle: "How to Use & Commands",
       setupPill: "INSTANT ACCESS",
       setupSteps: [
         "1. Open @kayceechekerbot on Telegram (t.me/kayceechekerbot)",
-        "2. Tap Start inside your Telegram chat",
+        "2. Tap /start inside your Telegram chat",
         "3. Paste any public TikTok video link",
-        "4. Receive inline menu + HD MP4 / MP3 / Check",
+        "4. Pick 576p–Original HD, MP3, Shazam, Preview, or Check",
       ],
       reqTitle: "BOT LINK & COMMANDS",
       reqs: [
@@ -456,13 +456,13 @@ window.KAYCEE_HUB_DATA = {
       name: "Kaycee Uploud",
       mobileTitle: "Kaycee\nUploud",
       eyebrow: "KAYCEE STUDIO  ◇  CHROME EXTENSION · v1.1.0-beta",
-      subtitle: "60FPS Lossless TikTok Upload Manager & Multi-Account Studio",
+      subtitle: "60FPS Lossless TikTok Uploader, Analyst FYP, Stats & KEcho Studio",
       heroDesc:
-        "Chrome Manifest V3 extension bypassing 576p browser canvas compression, enabling Auto HQ 60FPS uploads, Analyst FYP & KEcho detector.",
+        "Chrome Manifest V3 extension bypassing 576p canvas compression — Auto HQ 60FPS uploads, Analyst FYP predictor, Live Stats, KEcho & HD Downloader.",
       shortDesc:
-        "Chrome Manifest V3 extension bypassing 576p canvas compression, enabling Auto HQ upload, KEcho detector & Analyst FYP.",
+        "Chrome MV3 extension bypassing 576p canvas compression with Auto HQ 60FPS upload, Analyst FYP, Live Stats, KEcho & HD/MP3 Downloader.",
       detailDesc:
-        "Chrome Manifest V3 extension crafted for 60FPS anime & motion editors. Bypasses 576p browser canvas compression, forces Auto High-Quality uploads, and packs Analyst FYP + KEcho music detector.",
+        "Chrome Manifest V3 extension (loaded as Kaycee Studio) crafted for 60FPS anime & motion editors. Bypasses 576p browser canvas compression, forces Auto High-Quality uploads, and packs Analyst FYP, Video Stats + Best Upload Time, KEcho music detector, and watermark-free HD/MP3 downloads.",
       version: "v1.1.0-beta",
       versionBadge: "v1.1.0-BETA",
       size: "GitHub .ZIP",
@@ -484,12 +484,12 @@ window.KAYCEE_HUB_DATA = {
       repoUrl: "https://github.com/maulfx/kaycee_uploud",
       releasesUrl: "https://github.com/maulfx/kaycee_uploud/releases",
       buildNote:
-        "GitHub Release v1.1.0-beta + latest main (03 Oct 2026) · 100% Local Base64 avatar cache",
+        "GitHub main (0c792fe) · v1.1.0-beta · Local Base64 Avatar Cache + AnalystFYP Engine",
       previewImage: "assets/previews/ui-kaycee-uploud.png",
       previewBg: "#1B1426",
       previewCaption: "640 × 960 Retina Capture · Liquid Glass Chrome Popup",
       stageStyle: "uploud",
-      chips: ["60FPS Bypass", "KEcho & Analyst FYP", "100% Local Privacy"],
+      chips: ["60FPS Bypass", "Analyst FYP & Stats", "KEcho & Liquid Glass"],
       specs: [
         { label: "GITHUB RELEASE", value: "v1.1.0-beta" },
         { label: "PRIVACY", value: "100% Local Data" },
@@ -509,18 +509,18 @@ window.KAYCEE_HUB_DATA = {
         },
         {
           num: "02",
-          title: "Analyst FYP Predictor",
-          desc: "Real-time TikTok engagement velocity & FYP reach estimator right inside the Liquid Glass popup.",
+          title: "Analyst FYP & Best Upload Stats",
+          desc: "Real-time FYP probability score & batch distribution lifecycle (powered by AnalystFYP), plus live account Stats & Best Upload Time.",
         },
         {
           num: "03",
-          title: "KEcho Music Detector",
-          desc: "Shazam-style audio recognizer for active TikTok videos with Spotify, Apple Music & MP3 shortcuts.",
+          title: "KEcho Detector & HD Downloader",
+          desc: "Scan active TikTok audio for Shazam/Spotify/Apple Music matches and download watermark-free HD MP4 or MP3 straight from any tab.",
         },
         {
           num: "04",
-          title: "Multi-Account & Liquid FAB",
-          desc: "Switch creator profiles offline with Base64 cached avatars plus floating Liquid Glass quick tools on TikTok.",
+          title: "Offline Avatar Cache & Liquid Glass",
+          desc: "Isolated Base64 multi-account sync across TikTok Studio, single-window morphing FAB, Dark/Light custom colors & EN/ID bilingual UI.",
         },
       ],
       sectionRightTitle: "Load Unpacked Setup",
@@ -617,7 +617,7 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "02",
           title: "Extract to Adobe CEP Extensions Folder",
-          desc: "Unzip the folder into C:\\Program Files (x86)\\Common Files\\Adobe\\CEP\\extensions\\ (Windows) or /Library/Application Support/Adobe/CEP/extensions/ (macOS).",
+          desc: "Unzip the folder into C:\\Program Files\\Common Files\\Adobe\\CEP\\extensions\\ (Windows) or /Library/Application Support/Adobe/CEP/extensions/ (macOS).",
         },
         {
           num: "03",
@@ -627,7 +627,7 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "04",
           title: "Launch Inside After Effects",
-          desc: "Restart AE → Window → Extensions → Kaycee / Kaycee Flow. For AI modules in Kaycee Kit, download models once via Settings.",
+          desc: "Restart AE → Window → Extensions → Kaycee (for Kit) or Flow (for Kaycee Flow). For AI modules in Kaycee Kit, run Settings AI Engine Manager once.",
         },
       ],
       helperPill: "DEBUG MODE & PATH HELPER",
@@ -637,7 +637,7 @@ window.KAYCEE_HUB_DATA = {
       blocks: [
         {
           label: "WINDOWS EXTENSIONS FOLDER",
-          code: "C:\\Program Files (x86)\\Common Files\\Adobe\\CEP\\extensions\\",
+          code: "C:\\Program Files\\Common Files\\Adobe\\CEP\\extensions\\",
         },
         {
           label: "WINDOWS (POWERSHELL DEBUG MODE)",
@@ -669,7 +669,7 @@ window.KAYCEE_HUB_DATA = {
         {
           num: "04",
           title: "Load Unpacked & Pin Extension",
-          desc: "Click Load Unpacked → select the extracted folder containing manifest.json, then pin Kaycee Studio to your toolbar.",
+          desc: "Click Load Unpacked → select the extracted folder containing manifest.json, then pin Kaycee Studio to your toolbar and open tiktok.com.",
         },
       ],
       helperPill: "CHROME MV3 QUICK TIP",
@@ -748,7 +748,7 @@ window.KAYCEE_HUB_DATA = {
     },
     {
       q: "Apakah Kaycee Uploud butuh login akun atau kirim data ke server?",
-      a: "Tidak. Kaycee Uploud berjalan 100% lokal di browser Chrome/Brave/Edge dengan cache avatar Base64 lokal tanpa pernah meminta atau menyimpan password akunmu.",
+      a: "Tidak butuh login atau password akun TikTok. Pengaturan, 60FPS bypass & cache avatar Base64 disimpan 100% lokal di browser Chrome/Brave/Edge (sedangkan Analyst FYP & KEcho hanya memeriksa URL/audio video saat kamu menekan Scan).",
     },
   ],
 };
